@@ -1,0 +1,11 @@
+a = input()
+x,y,z = a.split(",")
+num1 = int(x)
+num2 = int(y)
+num3 = int(z)
+if num1 > (num2 and num3) :
+    print(f"The largest number is {num1}")
+elif num2 > (num1 and num3):
+    print(f"The largest number is {num2}")
+else:
+    print(f"The largest number is {num3}")
